@@ -1,0 +1,69 @@
+body {
+  background: #f7f7f7;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Título */
+.minimal-title {
+  text-align: center;
+  font-size: 2.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* Card minimalista */
+.minimal-card {
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  padding: 20px;
+}
+
+/* Barra de busca */
+.search-box {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #fff;
+  margin-bottom: 25px;
+}
+
+/* Botões CRUD */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Tabela */
+.minimal-table {
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+.minimal-table th {
+  background: #e6e6e6;
+  color: #333;
+  font-weight: 600;
+}
+
+.minimal-table td {
+  background: #fafafa;
+  border-color: #ddd;
+}
+
+/* Hover bonito */
+.minimal-table tbody tr:hover td {
+  background: #f0f0f0;
+  transition: 0.2s;
+}
